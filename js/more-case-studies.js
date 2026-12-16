@@ -10,8 +10,8 @@
       title: 'Simple Booking',
       role: 'Sole Product Designer · Research → Design → Code',
       imgPos: 'center top',
-      picture: [{ src: 'sb-hero.webp', type: 'image/webp' }],
-      img: { src: 'sb-hero.png', width: 2400, height: 1300, alt: '' }
+      picture: [{ src: 'images/sb-hero.webp', type: 'image/webp' }],
+      img: { src: 'images/sb-hero.png', width: 2400, height: 1300, alt: '' }
     },
     {
       href: 'healthcare.html',
@@ -19,7 +19,7 @@
       title: 'Healthcare Survey Platform',
       role: 'Sole Product Designer · Discovery → Front-end',
       imgPos: 'center',
-      img: { src: 'healthcare-provider-thumbnail.png?v=20260324', width: 1024, height: 725, alt: '' }
+      img: { src: 'images/healthcare-provider-thumbnail.png?v=20260324', width: 1024, height: 725, alt: '' }
     },
     {
       href: 'pos-app.html',
@@ -27,7 +27,7 @@
       title: 'Cashier POS App',
       role: 'Product Designer · Mobile POS',
       imgPos: 'center top',
-      img: { src: 'pos-app-thumbnail.png', width: 1024, height: 767, alt: '' }
+      img: { src: 'images/pos-app-thumbnail.png', width: 1024, height: 767, alt: '' }
     },
     {
       href: 'mobile-app.html',
@@ -35,7 +35,7 @@
       title: 'Mobile Shopping App',
       role: 'Sole Product Designer',
       imgPos: 'center',
-      img: { src: 'mobile-customer-shopping-app-thumbnail.png', width: 1024, height: 576, alt: '' }
+      img: { src: 'images/mobile-customer-shopping-app-thumbnail.png', width: 1024, height: 576, alt: '' }
     },
     {
       href: 'backoffice.html',
@@ -43,7 +43,7 @@
       title: 'Focalpay Back-office',
       role: 'Product Designer · Replenishment and Campaigns',
       imgPos: 'center top',
-      img: { src: 'Backoffice-Dashboard.png', width: 1200, height: 900, alt: '' }
+      img: { src: 'images/backoffice-dashboard.png', width: 1200, height: 900, alt: '' }
     }
   ];
 

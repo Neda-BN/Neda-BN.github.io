@@ -1009,7 +1009,7 @@ body.case-study-page.cs-v2 .cs-v2-decision .screen-wrap img {
     max-width: none;
   }
 
-  body.case-study-page.cs-v2 .cs-v2-decision img[src*="Add_discount_to_cart.png"] {
+  body.case-study-page.cs-v2 .cs-v2-decision img[src*="images/add-discount-to-cart.png"] {
     width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
